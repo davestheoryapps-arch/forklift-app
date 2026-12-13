@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "UK Forklift Theory",
+    "slug": "uk-forklift-theory",
+    "version": "1.0.0",
+    "scheme": "forklift-theory",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#1E293B",
+    "icon": "./assets/icon.png",
+    "plugins": [
+      "expo-router",
+      "expo-status-bar",
+      "expo-font"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.forklifttheory.revision",
+      "icon": "./assets/icon.png"
+    },
+    "android": {
+      "package": "com.forklifttheory.revision",
+      "icon": "./assets/icon.png",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#1E293B"
+      }
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "b8b6a862-dafd-4e31-b215-1bc5b6f5cfdf"
+      }
+    }
+  }
+}

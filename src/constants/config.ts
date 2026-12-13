@@ -1,0 +1,41 @@
+export const REMOTE_CONTENT_URL = 'https://example.com/forklift-content.json';
+export const FETCH_TIMEOUT_MS = 8000;
+
+/**
+ * DEV MOCK MODE. While true (and only in dev builds, never in production), the app never
+ * imports or initialises react-native-purchases, so it runs in Expo Go.
+ * DEV_MOCK_IS_PRO picks the starting state: false = Free, true = Paid.
+ * In mock mode "Unlock" and "Restore" simulate the purchase locally.
+ * Set DEV_MOCK_PRO to false once you are on a development build with RevenueCat keys.
+ */
+export const DEV_MOCK_PRO: boolean = __DEV__ && true;
+export const DEV_MOCK_IS_PRO = false;
+
+export const REVENUECAT_API_KEY_IOS = 'appl_REPLACE_ME';
+export const REVENUECAT_API_KEY_ANDROID = 'goog_REPLACE_ME';
+export const PRO_PRODUCT_ID = 'pro_unlock';
+export const PRICE_FALLBACK = '£7.99';
+
+export const PRIVACY_URL = 'https://example.com/privacy';
+export const TERMS_URL = 'https://example.com/terms';
+/** YouTube embeds in a WebView need a Referer; use a domain you own. */
+export const EMBED_REFERER = 'https://example.com';
+
+export const PASS_MARK = 0.8;
+export const PRACTICE_COUNT = 10;
+export const EXAM_COUNT = 25;
+
+export const STORAGE_KEYS = {
+  content: '@forklift/content',
+  contentVersion: '@forklift/contentVersion',
+  language: '@forklift/language',
+  scores: '@forklift/scores',
+  showEnglish: '@forklift/showEnglish',
+} as const;
+
+export const PRO_ENTITLEMENT_ID = 'pro_unlock';
+
+export const COLORS = {
+  yellow: '#F59E0B',
+  slate: '#1E293B',
+} as const;
