@@ -1,4 +1,4 @@
-export const REMOTE_CONTENT_URL = 'https://example.com/forklift-content.json';
+export const REMOTE_CONTENT_URL = 'https://davestheoryapps-arch.github.io/forklift-app/forklift-content.json';
 export const FETCH_TIMEOUT_MS = 8000;
 
 /**
@@ -16,10 +16,10 @@ export const REVENUECAT_API_KEY_ANDROID = 'goog_REPLACE_ME';
 export const PRO_PRODUCT_ID = 'pro_unlock';
 export const PRICE_FALLBACK = '£7.99';
 
-export const PRIVACY_URL = 'https://example.com/privacy';
-export const TERMS_URL = 'https://example.com/terms';
+export const PRIVACY_URL = 'https://davestheoryapps-arch.github.io/forklift-app/privacy.html';
+export const TERMS_URL = 'https://davestheoryapps-arch.github.io/forklift-app/terms.html';
 /** YouTube embeds in a WebView need a Referer; use a domain you own. */
-export const EMBED_REFERER = 'https://example.com';
+export const EMBED_REFERER = 'https://davestheoryapps-arch.github.io';
 
 export const PASS_MARK = 0.8;
 export const PRACTICE_COUNT = 10;
