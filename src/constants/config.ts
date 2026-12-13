@@ -11,8 +11,8 @@ export const FETCH_TIMEOUT_MS = 8000;
 export const DEV_MOCK_PRO: boolean = __DEV__ && true;
 export const DEV_MOCK_IS_PRO = false;
 
-export const REVENUECAT_API_KEY_IOS = 'appl_REPLACE_ME';
-export const REVENUECAT_API_KEY_ANDROID = 'goog_REPLACE_ME';
+export const REVENUECAT_API_KEY_IOS = 'Test Store';
+export const REVENUECAT_API_KEY_ANDROID = 'Test Store';
 export const PRO_PRODUCT_ID = 'pro_unlock';
 export const PRICE_FALLBACK = '£7.99';
 
