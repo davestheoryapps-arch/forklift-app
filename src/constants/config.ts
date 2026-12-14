@@ -13,7 +13,7 @@ export const DEV_MOCK_IS_PRO = false;
 
 export const REVENUECAT_API_KEY_IOS = 'test_YBZyNEkaKGeLECGUjnGTdTlmlaW';
 export const REVENUECAT_API_KEY_ANDROID = 'test_YBZyNEkaKGeLECGUjnGTdTlmlaW';
-export const PRO_PRODUCT_ID = 'pro_unlock';
+export const PRO_PRODUCT_ID = 'lifetime';
 export const PRICE_FALLBACK = '£7.99';
 
 export const PRIVACY_URL = 'https://davestheoryapps-arch.github.io/forklift-app/privacy.html';
@@ -33,7 +33,7 @@ export const STORAGE_KEYS = {
   showEnglish: '@forklift/showEnglish',
 } as const;
 
-export const PRO_ENTITLEMENT_ID = 'pro_unlock';
+export const PRO_ENTITLEMENT_ID = 'forklift_theory_pro';
 
 export const COLORS = {
   yellow: '#F59E0B',
