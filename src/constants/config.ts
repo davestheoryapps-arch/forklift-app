@@ -8,11 +8,11 @@ export const FETCH_TIMEOUT_MS = 8000;
  * In mock mode "Unlock" and "Restore" simulate the purchase locally.
  * Set DEV_MOCK_PRO to false once you are on a development build with RevenueCat keys.
  */
-export const DEV_MOCK_PRO: boolean = __DEV__ && true;
+export const DEV_MOCK_PRO: boolean = __DEV__ && false;
 export const DEV_MOCK_IS_PRO = false;
 
-export const REVENUECAT_API_KEY_IOS = 'test_YBZyNEkaKGeLECGUjnGTdTlmlaW';
-export const REVENUECAT_API_KEY_ANDROID = 'test_YBZyNEkaKGeLECGUjnGTdTlmlaW';
+export const REVENUECAT_API_KEY_IOS = 'test_YBZyNFkaKGelECGUjnGTdTlmlaW';
+export const REVENUECAT_API_KEY_ANDROID = 'test_YBZyNFkaKGelECGUjnGTdTlmlaW';
 export const PRO_PRODUCT_ID = 'lifetime';
 export const PRICE_FALLBACK = '£7.99';
 

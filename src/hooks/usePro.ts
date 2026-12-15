@@ -11,7 +11,7 @@ import {
 } from '@/constants/config';
 
 /** RevenueCat entitlement id. Same string as the product id; create both in the dashboard. */
-const PRO_ENTITLEMENT_ID = PRO_PRODUCT_ID;
+const PRO_ENTITLEMENT_ID = 'forklift_theory_pro';
 
 /** Keys into the i18n resources; the UI translates them. */
 export type ProMessageKey = 'purchaseFailed' | 'restoreNone' | 'restoredOk' | 'alreadyPro';
